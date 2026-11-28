@@ -27,7 +27,7 @@ I enjoy exploring emerging technologies, building practical solutions, and shari
 
 | Domain | Technologies & Skills |
 |---|---|
-| CRM Platforms | Oracle Siebel CRM, Siebel IP 20.6, 21.8, 25.3 |
+| CRM Platforms | Oracle Siebel CRM, Siebel IP  25.3 |
 | Telecom | BSS, OSS, Product Catalog, Pricing, Order Management |
 | Siebel Development | Workflows, eScripts, Business Services, Open UI |
 | Integration | REST APIs, SOAP, EAI, EIM, OIC |
